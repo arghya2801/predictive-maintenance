@@ -92,6 +92,20 @@ Random forest is a tie. The boosting libraries used default settings.
 - State that tool wear failures are mostly missed. The final test caught 1 of 4.
 - The final test had only 68 failures, so a few either way is noise. The cross-validated recall, 81%, is a safer figure to quote than 63 of 68.
 
+## Later change: fewer false alarms in unusual conditions
+
+The simulator showed the model predicting failures for worn tools at high speed, where the rules say it is safe. The training data has almost no readings there. I compared fixes using training data only, and chose to require at least 20 readings behind each decision (`min_samples_leaf=20` in `api/train.py`).
+
+| | Before | After |
+|---|---|---|
+| Safe conditions wrongly flagged, wear over 180 min and speed over 1,800 rpm | 63% | 16% |
+| Failures caught, cross-validated on 271 | 222 | 218 |
+| Failures caught, held-out test of 68 | 63 | 59 |
+| False alarms, held-out test | 8 | 0 |
+| Cost, held-out test | $197k | $214k |
+
+The first row comes from simulated conditions checked against the published rules, not from real readings. The tables above describe the model before this change. The held-out test has now been used for two models, so it is no longer a completely fresh test.
+
 ## Rerun it
 
 `.venv` uses Python 3.13 and `.venv-notebook` uses 3.11. To rebuild them:

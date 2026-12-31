@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#faf4ed, #191724);
+  --panel: light-dark(#fffaf3, #1f1d2e);
+  --ink: light-dark(#464261, #e0def4);
+  --muted: light-dark(#6e6a86, #908caa);
+  --line: light-dark(#dfdad9, #403d52);
+  --brand: light-dark(#7b6496, #c4a7e7);
+  --series: light-dark(#286983, #9ccfd8);
+  --alert: light-dark(#a8506a, #eb6f92);
+  --on-alert: light-dark(#fffaf3, #191724);
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-series: var(--series);
+  --color-alert: var(--alert);
+  --color-on-alert: var(--on-alert);
+  --font-sans: var(--font-barlow);
+  --font-display: var(--font-barlow-condensed);
+}
+
+@layer base {
+  body {
+    background: var(--page);
+    color: var(--ink);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  button,
+  select {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--series);
+    outline-offset: 2px;
+  }
+
+  input[type="range"] {
+    accent-color: var(--brand);
+  }
+
+  td,
+  th {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .needle {
+    transition:
+      cx 0.4s ease-out,
+      cy 0.4s ease-out;
+  }
+}

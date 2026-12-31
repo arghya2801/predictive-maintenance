@@ -1,0 +1,2176 @@
+{
+ "version": "gb-daf60c19",
+ "threshold": 0.4,
+ "visitCost": 2050,
+ "failureCost": 10300,
+ "rows": {
+  "total": 10000,
+  "train": 8000,
+  "heldOut": 2000,
+  "failures": 339
+ },
+ "crossValidatedRecall": 0.804,
+ "averagePrecision": 0.945,
+ "comparison": [
+  {
+   "name": "No model",
+   "caught": 0,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 700400
+  },
+  {
+   "name": "Original logistic regression",
+   "caught": 3,
+   "falseAlarms": 1,
+   "failures": 68,
+   "cost": 677700
+  },
+  {
+   "name": "Notebook's gradient boosting",
+   "caught": 39,
+   "falseAlarms": 7,
+   "failures": 68,
+   "cost": 393000
+  },
+  {
+   "name": "New gradient boosting",
+   "caught": 59,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 213650
+  },
+  {
+   "name": "Three published rules, no ML",
+   "caught": 63,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 180650
+  }
+ ],
+ "thresholds": [
+  {
+   "threshold": 0.01,
+   "caught": 67,
+   "falseAlarms": 159,
+   "failures": 68,
+   "cost": 473600
+  },
+  {
+   "threshold": 0.02,
+   "caught": 67,
+   "falseAlarms": 120,
+   "failures": 68,
+   "cost": 393650
+  },
+  {
+   "threshold": 0.03,
+   "caught": 66,
+   "falseAlarms": 104,
+   "failures": 68,
+   "cost": 369100
+  },
+  {
+   "threshold": 0.04,
+   "caught": 66,
+   "falseAlarms": 87,
+   "failures": 68,
+   "cost": 334250
+  },
+  {
+   "threshold": 0.05,
+   "caught": 65,
+   "falseAlarms": 70,
+   "failures": 68,
+   "cost": 307650
+  },
+  {
+   "threshold": 0.06,
+   "caught": 64,
+   "falseAlarms": 61,
+   "failures": 68,
+   "cost": 297450
+  },
+  {
+   "threshold": 0.07,
+   "caught": 63,
+   "falseAlarms": 48,
+   "failures": 68,
+   "cost": 279050
+  },
+  {
+   "threshold": 0.08,
+   "caught": 62,
+   "falseAlarms": 41,
+   "failures": 68,
+   "cost": 272950
+  },
+  {
+   "threshold": 0.09,
+   "caught": 62,
+   "falseAlarms": 37,
+   "failures": 68,
+   "cost": 264750
+  },
+  {
+   "threshold": 0.1,
+   "caught": 62,
+   "falseAlarms": 32,
+   "failures": 68,
+   "cost": 254500
+  },
+  {
+   "threshold": 0.11,
+   "caught": 61,
+   "falseAlarms": 27,
+   "failures": 68,
+   "cost": 252500
+  },
+  {
+   "threshold": 0.12,
+   "caught": 61,
+   "falseAlarms": 24,
+   "failures": 68,
+   "cost": 246350
+  },
+  {
+   "threshold": 0.13,
+   "caught": 61,
+   "falseAlarms": 22,
+   "failures": 68,
+   "cost": 242250
+  },
+  {
+   "threshold": 0.14,
+   "caught": 61,
+   "falseAlarms": 19,
+   "failures": 68,
+   "cost": 236100
+  },
+  {
+   "threshold": 0.15,
+   "caught": 61,
+   "falseAlarms": 16,
+   "failures": 68,
+   "cost": 229950
+  },
+  {
+   "threshold": 0.16,
+   "caught": 61,
+   "falseAlarms": 14,
+   "failures": 68,
+   "cost": 225850
+  },
+  {
+   "threshold": 0.17,
+   "caught": 61,
+   "falseAlarms": 12,
+   "failures": 68,
+   "cost": 221750
+  },
+  {
+   "threshold": 0.18,
+   "caught": 61,
+   "falseAlarms": 11,
+   "failures": 68,
+   "cost": 219700
+  },
+  {
+   "threshold": 0.19,
+   "caught": 61,
+   "falseAlarms": 10,
+   "failures": 68,
+   "cost": 217650
+  },
+  {
+   "threshold": 0.2,
+   "caught": 61,
+   "falseAlarms": 9,
+   "failures": 68,
+   "cost": 215600
+  },
+  {
+   "threshold": 0.21,
+   "caught": 61,
+   "falseAlarms": 9,
+   "failures": 68,
+   "cost": 215600
+  },
+  {
+   "threshold": 0.22,
+   "caught": 61,
+   "falseAlarms": 8,
+   "failures": 68,
+   "cost": 213550
+  },
+  {
+   "threshold": 0.23,
+   "caught": 61,
+   "falseAlarms": 7,
+   "failures": 68,
+   "cost": 211500
+  },
+  {
+   "threshold": 0.24,
+   "caught": 61,
+   "falseAlarms": 6,
+   "failures": 68,
+   "cost": 209450
+  },
+  {
+   "threshold": 0.25,
+   "caught": 61,
+   "falseAlarms": 6,
+   "failures": 68,
+   "cost": 209450
+  },
+  {
+   "threshold": 0.26,
+   "caught": 61,
+   "falseAlarms": 5,
+   "failures": 68,
+   "cost": 207400
+  },
+  {
+   "threshold": 0.27,
+   "caught": 61,
+   "falseAlarms": 5,
+   "failures": 68,
+   "cost": 207400
+  },
+  {
+   "threshold": 0.28,
+   "caught": 61,
+   "falseAlarms": 5,
+   "failures": 68,
+   "cost": 207400
+  },
+  {
+   "threshold": 0.29,
+   "caught": 61,
+   "falseAlarms": 4,
+   "failures": 68,
+   "cost": 205350
+  },
+  {
+   "threshold": 0.3,
+   "caught": 61,
+   "falseAlarms": 3,
+   "failures": 68,
+   "cost": 203300
+  },
+  {
+   "threshold": 0.31,
+   "caught": 61,
+   "falseAlarms": 3,
+   "failures": 68,
+   "cost": 203300
+  },
+  {
+   "threshold": 0.32,
+   "caught": 61,
+   "falseAlarms": 3,
+   "failures": 68,
+   "cost": 203300
+  },
+  {
+   "threshold": 0.33,
+   "caught": 61,
+   "falseAlarms": 2,
+   "failures": 68,
+   "cost": 201250
+  },
+  {
+   "threshold": 0.34,
+   "caught": 61,
+   "falseAlarms": 2,
+   "failures": 68,
+   "cost": 201250
+  },
+  {
+   "threshold": 0.35,
+   "caught": 61,
+   "falseAlarms": 1,
+   "failures": 68,
+   "cost": 199200
+  },
+  {
+   "threshold": 0.36,
+   "caught": 61,
+   "falseAlarms": 1,
+   "failures": 68,
+   "cost": 199200
+  },
+  {
+   "threshold": 0.37,
+   "caught": 61,
+   "falseAlarms": 1,
+   "failures": 68,
+   "cost": 199200
+  },
+  {
+   "threshold": 0.38,
+   "caught": 61,
+   "falseAlarms": 1,
+   "failures": 68,
+   "cost": 199200
+  },
+  {
+   "threshold": 0.39,
+   "caught": 59,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 213650
+  },
+  {
+   "threshold": 0.4,
+   "caught": 59,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 213650
+  },
+  {
+   "threshold": 0.41,
+   "caught": 59,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 213650
+  },
+  {
+   "threshold": 0.42,
+   "caught": 59,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 213650
+  },
+  {
+   "threshold": 0.43,
+   "caught": 59,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 213650
+  },
+  {
+   "threshold": 0.44,
+   "caught": 59,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 213650
+  },
+  {
+   "threshold": 0.45,
+   "caught": 59,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 213650
+  },
+  {
+   "threshold": 0.46,
+   "caught": 58,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 221900
+  },
+  {
+   "threshold": 0.47,
+   "caught": 58,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 221900
+  },
+  {
+   "threshold": 0.48,
+   "caught": 58,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 221900
+  },
+  {
+   "threshold": 0.49,
+   "caught": 58,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 221900
+  },
+  {
+   "threshold": 0.5,
+   "caught": 58,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 221900
+  },
+  {
+   "threshold": 0.51,
+   "caught": 58,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 221900
+  },
+  {
+   "threshold": 0.52,
+   "caught": 57,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 230150
+  },
+  {
+   "threshold": 0.53,
+   "caught": 57,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 230150
+  },
+  {
+   "threshold": 0.54,
+   "caught": 57,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 230150
+  },
+  {
+   "threshold": 0.55,
+   "caught": 57,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 230150
+  },
+  {
+   "threshold": 0.56,
+   "caught": 57,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 230150
+  },
+  {
+   "threshold": 0.57,
+   "caught": 56,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 238400
+  },
+  {
+   "threshold": 0.58,
+   "caught": 56,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 238400
+  },
+  {
+   "threshold": 0.59,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.6,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.61,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.62,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.63,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.64,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.65,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.66,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.67,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.68,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.69,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.7,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.71,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.72,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.73,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.74,
+   "caught": 55,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 246650
+  },
+  {
+   "threshold": 0.75,
+   "caught": 54,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 254900
+  },
+  {
+   "threshold": 0.76,
+   "caught": 54,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 254900
+  },
+  {
+   "threshold": 0.77,
+   "caught": 54,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 254900
+  },
+  {
+   "threshold": 0.78,
+   "caught": 54,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 254900
+  },
+  {
+   "threshold": 0.79,
+   "caught": 54,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 254900
+  },
+  {
+   "threshold": 0.8,
+   "caught": 54,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 254900
+  },
+  {
+   "threshold": 0.81,
+   "caught": 54,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 254900
+  },
+  {
+   "threshold": 0.82,
+   "caught": 54,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 254900
+  },
+  {
+   "threshold": 0.83,
+   "caught": 51,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 279650
+  },
+  {
+   "threshold": 0.84,
+   "caught": 46,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 320900
+  },
+  {
+   "threshold": 0.85,
+   "caught": 42,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 353900
+  },
+  {
+   "threshold": 0.86,
+   "caught": 42,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 353900
+  },
+  {
+   "threshold": 0.87,
+   "caught": 40,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 370400
+  },
+  {
+   "threshold": 0.88,
+   "caught": 39,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 378650
+  },
+  {
+   "threshold": 0.89,
+   "caught": 39,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 378650
+  },
+  {
+   "threshold": 0.9,
+   "caught": 38,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 386900
+  },
+  {
+   "threshold": 0.91,
+   "caught": 38,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 386900
+  },
+  {
+   "threshold": 0.92,
+   "caught": 29,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 461150
+  },
+  {
+   "threshold": 0.93,
+   "caught": 26,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 485900
+  },
+  {
+   "threshold": 0.94,
+   "caught": 24,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 502400
+  },
+  {
+   "threshold": 0.95,
+   "caught": 23,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 510650
+  },
+  {
+   "threshold": 0.96,
+   "caught": 17,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 560150
+  },
+  {
+   "threshold": 0.97,
+   "caught": 17,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 560150
+  },
+  {
+   "threshold": 0.98,
+   "caught": 11,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 609650
+  },
+  {
+   "threshold": 0.99,
+   "caught": 5,
+   "falseAlarms": 0,
+   "failures": 68,
+   "cost": 659150
+  }
+ ],
+ "causes": [
+  {
+   "cause": "Heat Dissipation Failure",
+   "caught": 21,
+   "total": 23
+  },
+  {
+   "cause": "No Failure",
+   "caught": 0,
+   "total": 1
+  },
+  {
+   "cause": "Overstrain Failure",
+   "caught": 12,
+   "total": 14
+  },
+  {
+   "cause": "Power Failure",
+   "caught": 26,
+   "total": 26
+  },
+  {
+   "cause": "Tool Wear Failure",
+   "caught": 0,
+   "total": 4
+  }
+ ],
+ "failureTypes": {
+  "Heat Dissipation Failure": 112,
+  "Power Failure": 95,
+  "Overstrain Failure": 78,
+  "Tool Wear Failure": 45,
+  "Random Failures": 18
+ },
+ "correlation": {
+  "columns": [
+   "air_temp",
+   "process_temp",
+   "speed",
+   "torque",
+   "tool_wear"
+  ],
+  "values": [
+   [
+    1.0,
+    0.88,
+    0.02,
+    -0.01,
+    0.01
+   ],
+   [
+    0.88,
+    1.0,
+    0.02,
+    -0.01,
+    0.01
+   ],
+   [
+    0.02,
+    0.02,
+    1.0,
+    -0.88,
+    0.0
+   ],
+   [
+    -0.01,
+    -0.01,
+    -0.88,
+    1.0,
+    -0.0
+   ],
+   [
+    0.01,
+    0.01,
+    0.0,
+    -0.0,
+    1.0
+   ]
+  ]
+ },
+ "sensors": {
+  "air_temp": [
+   {
+    "from": 295.3,
+    "to": 295.68,
+    "ok": 61,
+    "failed": 1
+   },
+   {
+    "from": 295.68,
+    "to": 296.07,
+    "ok": 51,
+    "failed": 2
+   },
+   {
+    "from": 296.07,
+    "to": 296.45,
+    "ok": 81,
+    "failed": 2
+   },
+   {
+    "from": 296.45,
+    "to": 296.83,
+    "ok": 142,
+    "failed": 3
+   },
+   {
+    "from": 296.83,
+    "to": 297.22,
+    "ok": 309,
+    "failed": 11
+   },
+   {
+    "from": 297.22,
+    "to": 297.6,
+    "ok": 573,
+    "failed": 10
+   },
+   {
+    "from": 297.6,
+    "to": 297.98,
+    "ok": 510,
+    "failed": 7
+   },
+   {
+    "from": 297.98,
+    "to": 298.37,
+    "ok": 738,
+    "failed": 17
+   },
+   {
+    "from": 298.37,
+    "to": 298.75,
+    "ok": 575,
+    "failed": 16
+   },
+   {
+    "from": 298.75,
+    "to": 299.13,
+    "ok": 766,
+    "failed": 19
+   },
+   {
+    "from": 299.13,
+    "to": 299.52,
+    "ok": 452,
+    "failed": 13
+   },
+   {
+    "from": 299.52,
+    "to": 299.9,
+    "ok": 346,
+    "failed": 6
+   },
+   {
+    "from": 299.9,
+    "to": 300.28,
+    "ok": 584,
+    "failed": 4
+   },
+   {
+    "from": 300.28,
+    "to": 300.67,
+    "ok": 807,
+    "failed": 24
+   },
+   {
+    "from": 300.67,
+    "to": 301.05,
+    "ok": 775,
+    "failed": 21
+   },
+   {
+    "from": 301.05,
+    "to": 301.43,
+    "ok": 474,
+    "failed": 8
+   },
+   {
+    "from": 301.43,
+    "to": 301.82,
+    "ok": 463,
+    "failed": 21
+   },
+   {
+    "from": 301.82,
+    "to": 302.2,
+    "ok": 293,
+    "failed": 34
+   },
+   {
+    "from": 302.2,
+    "to": 302.58,
+    "ok": 611,
+    "failed": 37
+   },
+   {
+    "from": 302.58,
+    "to": 302.97,
+    "ok": 292,
+    "failed": 28
+   },
+   {
+    "from": 302.97,
+    "to": 303.35,
+    "ok": 156,
+    "failed": 22
+   },
+   {
+    "from": 303.35,
+    "to": 303.73,
+    "ok": 322,
+    "failed": 26
+   },
+   {
+    "from": 303.73,
+    "to": 304.12,
+    "ok": 218,
+    "failed": 6
+   },
+   {
+    "from": 304.12,
+    "to": 304.5,
+    "ok": 62,
+    "failed": 1
+   }
+  ],
+  "process_temp": [
+   {
+    "from": 305.7,
+    "to": 306.04,
+    "ok": 25,
+    "failed": 0
+   },
+   {
+    "from": 306.04,
+    "to": 306.38,
+    "ok": 53,
+    "failed": 3
+   },
+   {
+    "from": 306.38,
+    "to": 306.71,
+    "ok": 35,
+    "failed": 0
+   },
+   {
+    "from": 306.71,
+    "to": 307.05,
+    "ok": 13,
+    "failed": 0
+   },
+   {
+    "from": 307.05,
+    "to": 307.39,
+    "ok": 90,
+    "failed": 2
+   },
+   {
+    "from": 307.39,
+    "to": 307.73,
+    "ok": 286,
+    "failed": 6
+   },
+   {
+    "from": 307.73,
+    "to": 308.06,
+    "ok": 411,
+    "failed": 10
+   },
+   {
+    "from": 308.06,
+    "to": 308.4,
+    "ok": 454,
+    "failed": 21
+   },
+   {
+    "from": 308.4,
+    "to": 308.74,
+    "ok": 959,
+    "failed": 18
+   },
+   {
+    "from": 308.74,
+    "to": 309.07,
+    "ok": 529,
+    "failed": 9
+   },
+   {
+    "from": 309.07,
+    "to": 309.41,
+    "ok": 829,
+    "failed": 13
+   },
+   {
+    "from": 309.41,
+    "to": 309.75,
+    "ok": 635,
+    "failed": 10
+   },
+   {
+    "from": 309.75,
+    "to": 310.09,
+    "ok": 528,
+    "failed": 24
+   },
+   {
+    "from": 310.09,
+    "to": 310.43,
+    "ok": 853,
+    "failed": 56
+   },
+   {
+    "from": 310.43,
+    "to": 310.76,
+    "ok": 809,
+    "failed": 37
+   },
+   {
+    "from": 310.76,
+    "to": 311.1,
+    "ok": 729,
+    "failed": 35
+   },
+   {
+    "from": 311.1,
+    "to": 311.44,
+    "ok": 775,
+    "failed": 29
+   },
+   {
+    "from": 311.44,
+    "to": 311.77,
+    "ok": 480,
+    "failed": 15
+   },
+   {
+    "from": 311.77,
+    "to": 312.11,
+    "ok": 410,
+    "failed": 29
+   },
+   {
+    "from": 312.11,
+    "to": 312.45,
+    "ok": 254,
+    "failed": 12
+   },
+   {
+    "from": 312.45,
+    "to": 312.79,
+    "ok": 174,
+    "failed": 2
+   },
+   {
+    "from": 312.79,
+    "to": 313.12,
+    "ok": 186,
+    "failed": 5
+   },
+   {
+    "from": 313.12,
+    "to": 313.46,
+    "ok": 101,
+    "failed": 2
+   },
+   {
+    "from": 313.46,
+    "to": 313.8,
+    "ok": 43,
+    "failed": 1
+   }
+  ],
+  "speed": [
+   {
+    "from": 1168.0,
+    "to": 1239.58,
+    "ok": 22,
+    "failed": 9
+   },
+   {
+    "from": 1239.58,
+    "to": 1311.17,
+    "ok": 213,
+    "failed": 52
+   },
+   {
+    "from": 1311.17,
+    "to": 1382.75,
+    "ok": 959,
+    "failed": 160
+   },
+   {
+    "from": 1382.75,
+    "to": 1454.33,
+    "ok": 2065,
+    "failed": 48
+   },
+   {
+    "from": 1454.33,
+    "to": 1525.92,
+    "ok": 2080,
+    "failed": 15
+   },
+   {
+    "from": 1525.92,
+    "to": 1597.5,
+    "ok": 1620,
+    "failed": 6
+   },
+   {
+    "from": 1597.5,
+    "to": 1669.08,
+    "ok": 1063,
+    "failed": 6
+   },
+   {
+    "from": 1669.08,
+    "to": 1740.67,
+    "ok": 641,
+    "failed": 6
+   },
+   {
+    "from": 1740.67,
+    "to": 1812.25,
+    "ok": 361,
+    "failed": 0
+   },
+   {
+    "from": 1812.25,
+    "to": 1883.83,
+    "ok": 217,
+    "failed": 2
+   },
+   {
+    "from": 1883.83,
+    "to": 1955.42,
+    "ok": 157,
+    "failed": 1
+   },
+   {
+    "from": 1955.42,
+    "to": 2027.0,
+    "ok": 98,
+    "failed": 1
+   },
+   {
+    "from": 2027.0,
+    "to": 2098.58,
+    "ok": 46,
+    "failed": 1
+   },
+   {
+    "from": 2098.58,
+    "to": 2170.17,
+    "ok": 40,
+    "failed": 1
+   },
+   {
+    "from": 2170.17,
+    "to": 2241.75,
+    "ok": 29,
+    "failed": 0
+   },
+   {
+    "from": 2241.75,
+    "to": 2313.33,
+    "ok": 19,
+    "failed": 2
+   },
+   {
+    "from": 2313.33,
+    "to": 2384.92,
+    "ok": 13,
+    "failed": 1
+   },
+   {
+    "from": 2384.92,
+    "to": 2456.5,
+    "ok": 9,
+    "failed": 0
+   },
+   {
+    "from": 2456.5,
+    "to": 2528.08,
+    "ok": 4,
+    "failed": 2
+   },
+   {
+    "from": 2528.08,
+    "to": 2599.67,
+    "ok": 2,
+    "failed": 5
+   },
+   {
+    "from": 2599.67,
+    "to": 2671.25,
+    "ok": 2,
+    "failed": 6
+   },
+   {
+    "from": 2671.25,
+    "to": 2742.83,
+    "ok": 1,
+    "failed": 9
+   },
+   {
+    "from": 2742.83,
+    "to": 2814.42,
+    "ok": 0,
+    "failed": 1
+   },
+   {
+    "from": 2814.42,
+    "to": 2886.0,
+    "ok": 0,
+    "failed": 5
+   }
+  ],
+  "torque": [
+   {
+    "from": 3.8,
+    "to": 6.83,
+    "ok": 0,
+    "failed": 5
+   },
+   {
+    "from": 6.83,
+    "to": 9.87,
+    "ok": 0,
+    "failed": 6
+   },
+   {
+    "from": 9.87,
+    "to": 12.9,
+    "ok": 3,
+    "failed": 14
+   },
+   {
+    "from": 12.9,
+    "to": 15.93,
+    "ok": 47,
+    "failed": 6
+   },
+   {
+    "from": 15.93,
+    "to": 18.97,
+    "ok": 90,
+    "failed": 2
+   },
+   {
+    "from": 18.97,
+    "to": 22.0,
+    "ok": 198,
+    "failed": 1
+   },
+   {
+    "from": 22.0,
+    "to": 25.03,
+    "ok": 322,
+    "failed": 2
+   },
+   {
+    "from": 25.03,
+    "to": 28.07,
+    "ok": 458,
+    "failed": 3
+   },
+   {
+    "from": 28.07,
+    "to": 31.1,
+    "ok": 716,
+    "failed": 8
+   },
+   {
+    "from": 31.1,
+    "to": 34.13,
+    "ok": 907,
+    "failed": 1
+   },
+   {
+    "from": 34.13,
+    "to": 37.17,
+    "ok": 1076,
+    "failed": 6
+   },
+   {
+    "from": 37.17,
+    "to": 40.2,
+    "ok": 1148,
+    "failed": 8
+   },
+   {
+    "from": 40.2,
+    "to": 43.23,
+    "ok": 1202,
+    "failed": 6
+   },
+   {
+    "from": 43.23,
+    "to": 46.27,
+    "ok": 1064,
+    "failed": 19
+   },
+   {
+    "from": 46.27,
+    "to": 49.3,
+    "ok": 900,
+    "failed": 36
+   },
+   {
+    "from": 49.3,
+    "to": 52.33,
+    "ok": 662,
+    "failed": 29
+   },
+   {
+    "from": 52.33,
+    "to": 55.37,
+    "ok": 440,
+    "failed": 41
+   },
+   {
+    "from": 55.37,
+    "to": 58.4,
+    "ok": 215,
+    "failed": 32
+   },
+   {
+    "from": 58.4,
+    "to": 61.43,
+    "ok": 139,
+    "failed": 33
+   },
+   {
+    "from": 61.43,
+    "to": 64.47,
+    "ok": 58,
+    "failed": 27
+   },
+   {
+    "from": 64.47,
+    "to": 67.5,
+    "ok": 13,
+    "failed": 19
+   },
+   {
+    "from": 67.5,
+    "to": 70.53,
+    "ok": 3,
+    "failed": 24
+   },
+   {
+    "from": 70.53,
+    "to": 73.57,
+    "ok": 0,
+    "failed": 6
+   },
+   {
+    "from": 73.57,
+    "to": 76.6,
+    "ok": 0,
+    "failed": 5
+   }
+  ],
+  "tool_wear": [
+   {
+    "from": 0.0,
+    "to": 10.54,
+    "ok": 531,
+    "failed": 14
+   },
+   {
+    "from": 10.54,
+    "to": 21.08,
+    "ok": 510,
+    "failed": 14
+   },
+   {
+    "from": 21.08,
+    "to": 31.62,
+    "ok": 447,
+    "failed": 10
+   },
+   {
+    "from": 31.62,
+    "to": 42.17,
+    "ok": 491,
+    "failed": 10
+   },
+   {
+    "from": 42.17,
+    "to": 52.71,
+    "ok": 451,
+    "failed": 6
+   },
+   {
+    "from": 52.71,
+    "to": 63.25,
+    "ok": 495,
+    "failed": 9
+   },
+   {
+    "from": 63.25,
+    "to": 73.79,
+    "ok": 442,
+    "failed": 14
+   },
+   {
+    "from": 73.79,
+    "to": 84.33,
+    "ok": 489,
+    "failed": 8
+   },
+   {
+    "from": 84.33,
+    "to": 94.88,
+    "ok": 441,
+    "failed": 16
+   },
+   {
+    "from": 94.88,
+    "to": 105.42,
+    "ok": 487,
+    "failed": 9
+   },
+   {
+    "from": 105.42,
+    "to": 115.96,
+    "ok": 448,
+    "failed": 13
+   },
+   {
+    "from": 115.96,
+    "to": 126.5,
+    "ok": 495,
+    "failed": 11
+   },
+   {
+    "from": 126.5,
+    "to": 137.04,
+    "ok": 497,
+    "failed": 7
+   },
+   {
+    "from": 137.04,
+    "to": 147.58,
+    "ok": 442,
+    "failed": 9
+   },
+   {
+    "from": 147.58,
+    "to": 158.12,
+    "ok": 493,
+    "failed": 11
+   },
+   {
+    "from": 158.12,
+    "to": 168.67,
+    "ok": 438,
+    "failed": 12
+   },
+   {
+    "from": 168.67,
+    "to": 179.21,
+    "ok": 499,
+    "failed": 11
+   },
+   {
+    "from": 179.21,
+    "to": 189.75,
+    "ok": 435,
+    "failed": 14
+   },
+   {
+    "from": 189.75,
+    "to": 200.29,
+    "ok": 486,
+    "failed": 23
+   },
+   {
+    "from": 200.29,
+    "to": 210.83,
+    "ok": 357,
+    "failed": 50
+   },
+   {
+    "from": 210.83,
+    "to": 221.38,
+    "ok": 205,
+    "failed": 38
+   },
+   {
+    "from": 221.38,
+    "to": 231.92,
+    "ok": 58,
+    "failed": 19
+   },
+   {
+    "from": 231.92,
+    "to": 242.46,
+    "ok": 20,
+    "failed": 7
+   },
+   {
+    "from": 242.46,
+    "to": 253.0,
+    "ok": 4,
+    "failed": 4
+   }
+  ],
+  "power": [
+   {
+    "from": 1148.44,
+    "to": 1536.84,
+    "ok": 0,
+    "failed": 3
+   },
+   {
+    "from": 1536.84,
+    "to": 1925.23,
+    "ok": 0,
+    "failed": 2
+   },
+   {
+    "from": 1925.23,
+    "to": 2313.63,
+    "ok": 0,
+    "failed": 1
+   },
+   {
+    "from": 2313.63,
+    "to": 2702.02,
+    "ok": 0,
+    "failed": 2
+   },
+   {
+    "from": 2702.02,
+    "to": 3090.42,
+    "ok": 0,
+    "failed": 5
+   },
+   {
+    "from": 3090.42,
+    "to": 3478.81,
+    "ok": 0,
+    "failed": 18
+   },
+   {
+    "from": 3478.81,
+    "to": 3867.21,
+    "ok": 76,
+    "failed": 1
+   },
+   {
+    "from": 3867.21,
+    "to": 4255.6,
+    "ok": 182,
+    "failed": 2
+   },
+   {
+    "from": 4255.6,
+    "to": 4644.0,
+    "ok": 326,
+    "failed": 1
+   },
+   {
+    "from": 4644.0,
+    "to": 5032.39,
+    "ok": 571,
+    "failed": 6
+   },
+   {
+    "from": 5032.39,
+    "to": 5420.79,
+    "ok": 899,
+    "failed": 6
+   },
+   {
+    "from": 5420.79,
+    "to": 5809.18,
+    "ok": 1165,
+    "failed": 6
+   },
+   {
+    "from": 5809.18,
+    "to": 6197.58,
+    "ok": 1429,
+    "failed": 12
+   },
+   {
+    "from": 6197.58,
+    "to": 6585.97,
+    "ok": 1417,
+    "failed": 16
+   },
+   {
+    "from": 6585.97,
+    "to": 6974.37,
+    "ok": 1248,
+    "failed": 34
+   },
+   {
+    "from": 6974.37,
+    "to": 7362.76,
+    "ok": 989,
+    "failed": 34
+   },
+   {
+    "from": 7362.76,
+    "to": 7751.16,
+    "ok": 685,
+    "failed": 30
+   },
+   {
+    "from": 7751.16,
+    "to": 8139.55,
+    "ok": 386,
+    "failed": 37
+   },
+   {
+    "from": 8139.55,
+    "to": 8527.95,
+    "ok": 188,
+    "failed": 34
+   },
+   {
+    "from": 8527.95,
+    "to": 8916.34,
+    "ok": 90,
+    "failed": 21
+   },
+   {
+    "from": 8916.34,
+    "to": 9304.74,
+    "ok": 10,
+    "failed": 36
+   },
+   {
+    "from": 9304.74,
+    "to": 9693.13,
+    "ok": 0,
+    "failed": 21
+   },
+   {
+    "from": 9693.13,
+    "to": 10081.53,
+    "ok": 0,
+    "failed": 7
+   },
+   {
+    "from": 10081.53,
+    "to": 10469.92,
+    "ok": 0,
+    "failed": 4
+   }
+  ],
+  "temp_diff": [
+   {
+    "from": 7.6,
+    "to": 7.79,
+    "ok": 40,
+    "failed": 8
+   },
+   {
+    "from": 7.79,
+    "to": 7.97,
+    "ok": 124,
+    "failed": 22
+   },
+   {
+    "from": 7.97,
+    "to": 8.16,
+    "ok": 103,
+    "failed": 16
+   },
+   {
+    "from": 8.16,
+    "to": 8.35,
+    "ok": 121,
+    "failed": 25
+   },
+   {
+    "from": 8.35,
+    "to": 8.54,
+    "ok": 176,
+    "failed": 42
+   },
+   {
+    "from": 8.54,
+    "to": 8.72,
+    "ok": 249,
+    "failed": 17
+   },
+   {
+    "from": 8.72,
+    "to": 8.91,
+    "ok": 475,
+    "failed": 17
+   },
+   {
+    "from": 8.91,
+    "to": 9.1,
+    "ok": 452,
+    "failed": 10
+   },
+   {
+    "from": 9.1,
+    "to": 9.29,
+    "ok": 580,
+    "failed": 12
+   },
+   {
+    "from": 9.29,
+    "to": 9.47,
+    "ok": 920,
+    "failed": 21
+   },
+   {
+    "from": 9.47,
+    "to": 9.66,
+    "ok": 887,
+    "failed": 23
+   },
+   {
+    "from": 9.66,
+    "to": 9.85,
+    "ok": 709,
+    "failed": 15
+   },
+   {
+    "from": 9.85,
+    "to": 10.04,
+    "ok": 466,
+    "failed": 7
+   },
+   {
+    "from": 10.04,
+    "to": 10.22,
+    "ok": 324,
+    "failed": 10
+   },
+   {
+    "from": 10.22,
+    "to": 10.41,
+    "ok": 235,
+    "failed": 7
+   },
+   {
+    "from": 10.41,
+    "to": 10.6,
+    "ok": 289,
+    "failed": 6
+   },
+   {
+    "from": 10.6,
+    "to": 10.79,
+    "ok": 357,
+    "failed": 8
+   },
+   {
+    "from": 10.79,
+    "to": 10.98,
+    "ok": 645,
+    "failed": 19
+   },
+   {
+    "from": 10.98,
+    "to": 11.16,
+    "ok": 909,
+    "failed": 21
+   },
+   {
+    "from": 11.16,
+    "to": 11.35,
+    "ok": 800,
+    "failed": 19
+   },
+   {
+    "from": 11.35,
+    "to": 11.54,
+    "ok": 535,
+    "failed": 11
+   },
+   {
+    "from": 11.54,
+    "to": 11.73,
+    "ok": 138,
+    "failed": 1
+   },
+   {
+    "from": 11.73,
+    "to": 11.91,
+    "ok": 95,
+    "failed": 1
+   },
+   {
+    "from": 11.91,
+    "to": 12.1,
+    "ok": 32,
+    "failed": 1
+   }
+  ],
+  "strain": [
+   {
+    "from": 0.0,
+    "to": 687.38,
+    "ok": 915,
+    "failed": 26
+   },
+   {
+    "from": 687.38,
+    "to": 1374.75,
+    "ok": 858,
+    "failed": 20
+   },
+   {
+    "from": 1374.75,
+    "to": 2062.12,
+    "ok": 779,
+    "failed": 16
+   },
+   {
+    "from": 2062.12,
+    "to": 2749.5,
+    "ok": 814,
+    "failed": 10
+   },
+   {
+    "from": 2749.5,
+    "to": 3436.88,
+    "ok": 811,
+    "failed": 11
+   },
+   {
+    "from": 3436.88,
+    "to": 4124.25,
+    "ok": 846,
+    "failed": 14
+   },
+   {
+    "from": 4124.25,
+    "to": 4811.62,
+    "ok": 775,
+    "failed": 14
+   },
+   {
+    "from": 4811.62,
+    "to": 5499.0,
+    "ok": 745,
+    "failed": 14
+   },
+   {
+    "from": 5499.0,
+    "to": 6186.38,
+    "ok": 717,
+    "failed": 9
+   },
+   {
+    "from": 6186.38,
+    "to": 6873.75,
+    "ok": 586,
+    "failed": 19
+   },
+   {
+    "from": 6873.75,
+    "to": 7561.12,
+    "ok": 516,
+    "failed": 10
+   },
+   {
+    "from": 7561.12,
+    "to": 8248.5,
+    "ok": 434,
+    "failed": 21
+   },
+   {
+    "from": 8248.5,
+    "to": 8935.88,
+    "ok": 332,
+    "failed": 20
+   },
+   {
+    "from": 8935.88,
+    "to": 9623.25,
+    "ok": 256,
+    "failed": 11
+   },
+   {
+    "from": 9623.25,
+    "to": 10310.62,
+    "ok": 158,
+    "failed": 12
+   },
+   {
+    "from": 10310.62,
+    "to": 10998.0,
+    "ok": 96,
+    "failed": 10
+   },
+   {
+    "from": 10998.0,
+    "to": 11685.38,
+    "ok": 14,
+    "failed": 51
+   },
+   {
+    "from": 11685.38,
+    "to": 12372.75,
+    "ok": 9,
+    "failed": 20
+   },
+   {
+    "from": 12372.75,
+    "to": 13060.12,
+    "ok": 0,
+    "failed": 14
+   },
+   {
+    "from": 13060.12,
+    "to": 13747.5,
+    "ok": 0,
+    "failed": 11
+   },
+   {
+    "from": 13747.5,
+    "to": 14434.88,
+    "ok": 0,
+    "failed": 3
+   },
+   {
+    "from": 14434.88,
+    "to": 15122.25,
+    "ok": 0,
+    "failed": 2
+   },
+   {
+    "from": 15122.25,
+    "to": 15809.62,
+    "ok": 0,
+    "failed": 0
+   },
+   {
+    "from": 15809.62,
+    "to": 16497.0,
+    "ok": 0,
+    "failed": 1
+   }
+  ]
+ },
+ "ranges": {
+  "tool_wear": [
+   0.0,
+   253.0
+  ],
+  "power": [
+   1148.4406104462846,
+   10469.923004765633
+  ],
+  "temp_diff": [
+   7.599999999999966,
+   12.100000000000023
+  ],
+  "speed": [
+   1168.0,
+   2886.0
+  ],
+  "torque": [
+   3.8,
+   76.2
+  ],
+  "strain": [
+   0.0,
+   16497.0
+  ],
+  "air_temp": [
+   295.3,
+   304.4
+  ],
+  "process_temp": [
+   305.7,
+   313.8
+  ]
+ },
+ "notebook": {
+  "models": [
+   {
+    "name": "Gradient Boosting Classifier",
+    "accuracy": 0.9807,
+    "auc": 0.9693,
+    "recall": 0.5264,
+    "precision": 0.8461,
+    "f1": 0.6412
+   },
+   {
+    "name": "Light Gradient Boosting Machine",
+    "accuracy": 0.9774,
+    "auc": 0.9575,
+    "recall": 0.5359,
+    "precision": 0.7266,
+    "f1": 0.6111
+   },
+   {
+    "name": "Extreme Gradient Boosting",
+    "accuracy": 0.9761,
+    "auc": 0.9541,
+    "recall": 0.5272,
+    "precision": 0.7072,
+    "f1": 0.5969
+   },
+   {
+    "name": "Ada Boost Classifier",
+    "accuracy": 0.9749,
+    "auc": 0.9482,
+    "recall": 0.4636,
+    "precision": 0.7108,
+    "f1": 0.5534
+   },
+   {
+    "name": "Random Forest Classifier",
+    "accuracy": 0.9801,
+    "auc": 0.9467,
+    "recall": 0.523,
+    "precision": 0.8332,
+    "f1": 0.6302
+   },
+   {
+    "name": "Extra Trees Classifier",
+    "accuracy": 0.975,
+    "auc": 0.9263,
+    "recall": 0.371,
+    "precision": 0.7888,
+    "f1": 0.4967
+   },
+   {
+    "name": "Naive Bayes",
+    "accuracy": 0.9711,
+    "auc": 0.8675,
+    "recall": 0.1641,
+    "precision": 0.8967,
+    "f1": 0.2712
+   },
+   {
+    "name": "Ridge Classifier",
+    "accuracy": 0.9661,
+    "auc": 0.8106,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0
+   },
+   {
+    "name": "Linear Discriminant Analysis",
+    "accuracy": 0.9671,
+    "auc": 0.8106,
+    "recall": 0.0337,
+    "precision": 0.65,
+    "f1": 0.0637
+   },
+   {
+    "name": "Logistic Regression",
+    "accuracy": 0.9673,
+    "auc": 0.8102,
+    "recall": 0.0422,
+    "precision": 0.6667,
+    "f1": 0.0785
+   },
+   {
+    "name": "Decision Tree Classifier",
+    "accuracy": 0.9707,
+    "auc": 0.771,
+    "recall": 0.5569,
+    "precision": 0.5729,
+    "f1": 0.5586
+   },
+   {
+    "name": "K Neighbors Classifier",
+    "accuracy": 0.9769,
+    "auc": 0.7569,
+    "recall": 0.3712,
+    "precision": 0.872,
+    "f1": 0.5132
+   },
+   {
+    "name": "Quadratic Discriminant Analysis",
+    "accuracy": 0.5711,
+    "auc": 0.5306,
+    "recall": 0.4326,
+    "precision": 0.073,
+    "f1": 0.0576
+   },
+   {
+    "name": "Dummy Classifier",
+    "accuracy": 0.9661,
+    "auc": 0.5,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0
+   },
+   {
+    "name": "SVM - Linear Kernel",
+    "accuracy": 0.9624,
+    "auc": 0.3755,
+    "recall": 0.0043,
+    "precision": 0.1,
+    "f1": 0.0083
+   }
+  ],
+  "confusion": {
+   "gradientBoosting": [
+    [
+     2888,
+     10
+    ],
+    [
+     56,
+     46
+    ]
+   ],
+   "logisticRegression": [
+    [
+     2898,
+     0
+    ],
+    [
+     99,
+     3
+    ]
+   ]
+  }
+ }
+}
